@@ -1,0 +1,2 @@
+2026/08/21 07:44:24 [error] 13164#2044: *1 CreateFile() "C:\Users\CEPI\Desktop\Gabriel.olv\nginx-1.31.3\nginx-1.31.3/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/08/21 07:54:23 [notice] 3760#15860: signal process started
